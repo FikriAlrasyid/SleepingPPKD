@@ -1,0 +1,17 @@
+CARA MENGISI FOTO KAMAR
+=======================
+
+Letakkan foto-foto kamar tipe ini di folder ini.
+
+- Format yang didukung: .jpg .jpeg .png .webp
+- Boleh berapa pun jumlahnya (mis. 1.jpg, 2.jpg, 3.jpg).
+- Foto akan tampil otomatis sebagai galeri di halaman detail kamar,
+  diurutkan berdasarkan nama file (1, 2, 3, ...).
+- Semua kamar dengan tipe yang sama memakai foto dari folder ini,
+  jadi cukup isi sekali untuk seluruh kamar bertipe sama.
+
+Foto pertama (nama file paling awal secara urutan) dipakai sebagai
+foto utama / thumbnail.
+
+Jika folder ini dibiarkan kosong, sistem memakai gambar default
+dari kolom "image" kamar.
